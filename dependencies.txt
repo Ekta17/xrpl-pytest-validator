@@ -1,0 +1,4 @@
+xrpl-py
+python-dotenv
+pytest
+pytest-rerunfailures

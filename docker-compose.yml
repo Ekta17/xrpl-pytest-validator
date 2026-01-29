@@ -1,0 +1,13 @@
+services:
+  xrpl:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+      - pip-cache:/root/.cache/pip
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: bash -lc "pip install -r requirements.txt && python -m app.main"
+
+volumes:
+  pip-cache:
